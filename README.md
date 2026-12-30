@@ -3,7 +3,6 @@
 I am Victor, a computer science undergraduate from [BINUS University]([https://utdallas.edu/](https://binus.ac.id/)). I am currently working at GoPay. Feel free to connect with me here:
 
 [![Linkedin Badge](https://img.shields.io/badge/-victorhalimm-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/victorhalimm/)](https://www.linkedin.com/in/victorhalimm/)
-[![Instagram Badge](https://img.shields.io/badge/-victorhalim_-purple?style=flat-square&logo=instagram&logoColor=white&link=https://instagram.com/victorhalim_/)](https://instagram.com/victorhalim_)
 [![Gmail Badge](https://img.shields.io/badge/-victorhalim18@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:victorhalim18@gmail.com)](mailto:victorhalim18@gmail.com)
 
 ## ⚡ Technologies
